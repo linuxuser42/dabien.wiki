@@ -6,7 +6,7 @@ At the moment you will find tested Dabien ISO's, demos and other stuff on this G
 > Google link: https://drive.google.com/drive/folders/16KeaBQv0rT0PH0iqkDsIIzNs1lk2AK8S?usp=sharing
 
 ## What is Dabien?
-Dabien is a Debian version made to cover the need for Danish pre-configuration and some beautification of the Gnome desktop. Also the need to make a USB stick with persistence is prioritized.
+Dabien is a Debian version made using the Debian Live Build platform to cover the need for Danish pre-configuration and some beautification of the Gnome desktop. Also the need to make a USB stick with persistence is prioritized.
 Among the files on the Goggle drive page above, there is a pdf file with embedded video that you can watch using a good PDF viewer, e.g. Okular.
 
 ## How to's
