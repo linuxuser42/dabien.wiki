@@ -1,4 +1,3 @@
-# The Dabien homepage
 
 Here you will find info and links to the latest versions of the Dabien builds.
 
